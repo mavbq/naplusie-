@@ -1,0 +1,23 @@
+name: DvP
+on:
+  schedule:
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pobierz tabele
+        run: |
+          curl -fsSL --compressed --max-time 60 -o /tmp/dvp.html https://www.fantasypros.com/daily-fantasy/nba/fanduel-defense-vs-position.php
+          grep -q "FD PTS" /tmp/dvp.html
+          mv /tmp/dvp.html dvp.html
+      - name: Zapisz
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add dvp.html
+          git diff --cached --quiet || (git commit -m "Aktualizacja DvP" && git push)
