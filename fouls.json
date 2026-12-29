@@ -1,7 +1,7 @@
 [
   {
     "n": "Brooklyn Nets",
-    "f": 25.064516
+    "f": 25.03125
   },
   {
     "n": "Toronto Raptors",
@@ -9,7 +9,7 @@
   },
   {
     "n": "Sacramento Kings",
-    "f": 23.206896
+    "f": 23.2
   },
   {
     "n": "New Orleans Pelicans",
@@ -17,11 +17,11 @@
   },
   {
     "n": "Memphis Grizzlies",
-    "f": 22.787878
+    "f": 22.705883
   },
   {
     "n": "Utah Jazz",
-    "f": 22.625
+    "f": 22.454546
   },
   {
     "n": "Chicago Bulls",
@@ -29,39 +29,39 @@
   },
   {
     "n": "Detroit Pistons",
-    "f": 22.161291
-  },
-  {
-    "n": "Orlando Magic",
-    "f": 22.133333
+    "f": 22.21875
   },
   {
     "n": "Milwaukee Bucks",
-    "f": 22.09375
+    "f": 22.121212
+  },
+  {
+    "n": "Orlando Magic",
+    "f": 21.967741
   },
   {
     "n": "Portland Trail Blazers",
-    "f": 21.806452
-  },
-  {
-    "n": "New York Knicks",
-    "f": 21.709677
+    "f": 21.78125
   },
   {
     "n": "Los Angeles Lakers",
-    "f": 21.67742
+    "f": 21.75
+  },
+  {
+    "n": "New York Knicks",
+    "f": 21.71875
   },
   {
     "n": "LA Clippers",
-    "f": 21.5
-  },
-  {
-    "n": "Cleveland Cavaliers",
-    "f": 21.419355
+    "f": 21.387096
   },
   {
     "n": "Minnesota Timberwolves",
-    "f": 21.375
+    "f": 21.242424
+  },
+  {
+    "n": "Cleveland Cavaliers",
+    "f": 21.15625
   },
   {
     "n": "Phoenix Suns",
@@ -73,50 +73,50 @@
   },
   {
     "n": "Golden State Warriors",
-    "f": 20.806452
-  },
-  {
-    "n": "Atlanta Hawks",
-    "f": 20.6
+    "f": 20.65625
   },
   {
     "n": "Washington Wizards",
-    "f": 20.59375
+    "f": 20.636364
   },
   {
-    "n": "Charlotte Hornets",
-    "f": 20.466667
+    "n": "Atlanta Hawks",
+    "f": 20.516129
   },
   {
     "n": "Dallas Mavericks",
     "f": 20.433332
   },
   {
+    "n": "Charlotte Hornets",
+    "f": 20.419355
+  },
+  {
     "n": "Denver Nuggets",
-    "f": 20.344828
+    "f": 20.333334
   },
   {
     "n": "Miami Heat",
-    "f": 19.709677
+    "f": 19.90625
   },
   {
     "n": "Houston Rockets",
-    "f": 19.633333
+    "f": 19.774193
   },
   {
     "n": "Philadelphia 76ers",
-    "f": 19.32258
-  },
-  {
-    "n": "Indiana Pacers",
-    "f": 19.032259
+    "f": 19.375
   },
   {
     "n": "Oklahoma City Thunder",
-    "f": 18.838709
+    "f": 19.09375
+  },
+  {
+    "n": "Indiana Pacers",
+    "f": 19.03125
   },
   {
     "n": "San Antonio Spurs",
-    "f": 18.60606
+    "f": 18.588236
   }
 ]
