@@ -5,7 +5,7 @@
   },
   {
     "n": "Toronto Raptors",
-    "f": 23.516129
+    "f": 23.5
   },
   {
     "n": "Sacramento Kings",
@@ -13,7 +13,7 @@
   },
   {
     "n": "New Orleans Pelicans",
-    "f": 23.060606
+    "f": 23.147058
   },
   {
     "n": "Memphis Grizzlies",
@@ -56,24 +56,20 @@
     "f": 21.387096
   },
   {
-    "n": "Minnesota Timberwolves",
-    "f": 21.242424
+    "n": "Cleveland Cavaliers",
+    "f": 21.151516
   },
   {
-    "n": "Cleveland Cavaliers",
-    "f": 21.15625
+    "n": "Minnesota Timberwolves",
+    "f": 21.088236
   },
   {
     "n": "Phoenix Suns",
-    "f": 21.096775
+    "f": 21.0625
   },
   {
     "n": "Boston Celtics",
-    "f": 20.935484
-  },
-  {
-    "n": "Golden State Warriors",
-    "f": 20.65625
+    "f": 20.84375
   },
   {
     "n": "Washington Wizards",
@@ -82,6 +78,10 @@
   {
     "n": "Atlanta Hawks",
     "f": 20.516129
+  },
+  {
+    "n": "Golden State Warriors",
+    "f": 20.484848
   },
   {
     "n": "Dallas Mavericks",
@@ -93,7 +93,7 @@
   },
   {
     "n": "Denver Nuggets",
-    "f": 20.333334
+    "f": 20.129032
   },
   {
     "n": "Miami Heat",
