@@ -1,23 +1,23 @@
 [
   {
     "n": "Brooklyn Nets",
-    "f": 25.03125
+    "f": 24.787878
   },
   {
     "n": "Toronto Raptors",
     "f": 23.5
   },
   {
-    "n": "Sacramento Kings",
-    "f": 23.2
-  },
-  {
     "n": "New Orleans Pelicans",
     "f": 23.147058
   },
   {
+    "n": "Sacramento Kings",
+    "f": 23.0
+  },
+  {
     "n": "Memphis Grizzlies",
-    "f": 22.705883
+    "f": 22.571428
   },
   {
     "n": "Utah Jazz",
@@ -25,7 +25,7 @@
   },
   {
     "n": "Chicago Bulls",
-    "f": 22.258064
+    "f": 22.25
   },
   {
     "n": "Detroit Pistons",
@@ -33,19 +33,19 @@
   },
   {
     "n": "Milwaukee Bucks",
-    "f": 22.121212
+    "f": 22.147058
   },
   {
     "n": "Orlando Magic",
-    "f": 21.967741
+    "f": 21.96875
   },
   {
     "n": "Portland Trail Blazers",
-    "f": 21.78125
+    "f": 21.878788
   },
   {
     "n": "Los Angeles Lakers",
-    "f": 21.75
+    "f": 21.787878
   },
   {
     "n": "New York Knicks",
@@ -53,7 +53,7 @@
   },
   {
     "n": "LA Clippers",
-    "f": 21.387096
+    "f": 21.3125
   },
   {
     "n": "Cleveland Cavaliers",
@@ -76,20 +76,20 @@
     "f": 20.636364
   },
   {
-    "n": "Atlanta Hawks",
+    "n": "Dallas Mavericks",
     "f": 20.516129
+  },
+  {
+    "n": "Atlanta Hawks",
+    "f": 20.5
   },
   {
     "n": "Golden State Warriors",
     "f": 20.484848
   },
   {
-    "n": "Dallas Mavericks",
-    "f": 20.433332
-  },
-  {
     "n": "Charlotte Hornets",
-    "f": 20.419355
+    "f": 20.4375
   },
   {
     "n": "Denver Nuggets",
@@ -97,26 +97,26 @@
   },
   {
     "n": "Miami Heat",
-    "f": 19.90625
+    "f": 20.09091
   },
   {
     "n": "Houston Rockets",
-    "f": 19.774193
+    "f": 19.9375
   },
   {
     "n": "Philadelphia 76ers",
-    "f": 19.375
-  },
-  {
-    "n": "Oklahoma City Thunder",
-    "f": 19.09375
+    "f": 19.272728
   },
   {
     "n": "Indiana Pacers",
-    "f": 19.03125
+    "f": 19.060606
+  },
+  {
+    "n": "Oklahoma City Thunder",
+    "f": 18.939394
   },
   {
     "n": "San Antonio Spurs",
-    "f": 18.588236
+    "f": 18.714285
   }
 ]
